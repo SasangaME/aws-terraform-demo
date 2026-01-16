@@ -1,4 +1,4 @@
 resource "local_file" "cat" {
-  filename = "./cat.txt"
+  filename = var.cat_filename
   content  = var.cat_name
 }
